@@ -1,0 +1,20 @@
+{
+  "name": "示例词书",
+  "words": [
+    {
+      "word": "apple",
+      "phonetic": "ˈæpl",
+      "definition": "苹果"
+    },
+    {
+      "word": "book",
+      "phonetic": "bʊk",
+      "definition": "书；订购"
+    },
+    {
+      "word": "focus",
+      "phonetic": "ˈfoʊkəs",
+      "definition": "焦点；集中"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "word_forms_source": "《全国大学英语四、六级考试大纲（2016年修订版）》词表",
+  "definition_source": "中文维基词典、英语维基词典中文译义（经 Kaikki.org 提取）；缺释义时用 CC-CEDICT 补",
+  "license": "词形来自上述考试大纲；释义与音标来自维基词典及 CC-CEDICT，均按 CC BY-SA 4.0 许可使用",
+  "official_headwords_stated": 5418,
+  "official_derivatives_stated": 2551,
+  "extracted_headword_rows": 5377,
+  "extracted_unique_forms": 7813,
+  "cet4_count": 6122,
+  "cet6_book_count": 7813,
+  "with_definition": 7483,
+  "with_ipa": 7644,
+  "note": "大纲正文每页42个词目，128页加末页 zoom 共5377条词目行（含同形异义词分行）。与大纲封面统计5418/2551略有出入；已去掉页脚误入的“词”字，并合并被拆开的词形。同形异义词合并为一条学习卡片。"
+}
